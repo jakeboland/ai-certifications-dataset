@@ -63,6 +63,8 @@ Fields in each record of `credentials.json`, in order.
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); the full text is in [`LICENSE`](LICENSE). Attribution line:
 
-> AI Course Check (aicoursecheck.com), with a link to <https://aicoursecheck.com/data/>
+> AI Course Check (~~aicoursecheck.com~~), with a link to ~~<https://aicoursecheck.com/data/>~~
+
+> <span style="color: red;">**NOTE:**</span>*As of 28 December, 2026, the AI Course Check site is gone, with an HTTP 410 status code. The data from the website can still be found on [a HuggingFace repository])(https://huggingface.co/datasets/aicoursecheck/ai-certifications).*
 
 The license covers the selection and structure of the dataset; issuer names, exam codes and prices are facts from the issuers' own pages.
